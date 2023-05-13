@@ -1,7 +1,7 @@
 Movie rating managemnet
 ==========================
 
-# 01. Introduction
+## 01. Introduction
 
 <img src="https://camo.githubusercontent.com/a550696650e65d84c11dbc2b993573bfb59a6479b1cf364e72b0b0d2ac2325dd/68747470733a2f2f63646e2e706978616261792e636f6d2f70686f746f2f323031362f30312f32322f30382f31372f62616e6e65722d313135353433375f313238302e706e67">
 ❤<span style="color: #808080"> 영화 평점 관리 프로그램 "MRM"
@@ -33,5 +33,5 @@ MRM의 사용자는 실행 파일을 통해 영화 평점 관리 프로그램을
     7 => 영화를 평점 순으로 정렬한다.
     0 => MovieRating을 종료한다.
  
-03. User Guidelines
+## 03. User Guidelines
 ========================
